@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <header>
+            <h1>Task Master</h1>
+            <p>Sua lista de tarefas!</p>
+        </header>
+
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="Digite e aperte Enter" required autocomplete="off">
+        </form>
+
+        <div class="filters">
+            <button type="button" class="filter-btn active" data-filter="all">Todas</button>
+            <button type="button" class="filter-btn" data-filter="pending">Pendentes</button>
+            <button type="button" class="filter-btn" data-filter="completed">Concluídas</button>
+        </div>
+
+        <!-- A lista onde o JS vai colocar as tarefas e os botões de excluir -->
+        <ul id="task-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
